@@ -1,0 +1,59 @@
+# ---- Large data / generated artifacts (regenerable; too big for git) ----
+data/
+advantage_inference/
+outputs4/
+QLASS-Adv/
+QLASS-log/
+QLASS-output/
+QLASS-wandb/
+
+# ---- WebShop search index + converted docs (built by build_index.sh) ----
+envs/webshop/src/webshop/search_engine/indexes/
+envs/webshop/src/webshop/search_engine/resources/
+envs/webshop/src/webshop/search_engine/resources_100/
+envs/webshop/src/webshop/search_engine/resources_1k/
+envs/webshop/src/webshop/search_engine/resources_100k/
+envs/webshop/src/webshop/search_index/
+envs/webshop/src/webshop/data/
+**/documents.jsonl
+
+# ---- Cluster / run logs ----
+condor_out/
+logs/
+slurm-out/
+wandb/
+*.log
+
+# ---- Model / data binaries ----
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.parquet
+*.h5
+chromedriver
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# ---- Editor / OS / local ----
+.claude/
+.vscode/
+.idea/
+.DS_Store
+tea_debug.log
+
+# ---- Personal docs (not code) ----
+*.pptx
+
+# Local holding area for removed/experimental files (not shipped)
+archive/
+
+# ---- Local cluster submit wrappers (not part of the release) ----
+slurm/
